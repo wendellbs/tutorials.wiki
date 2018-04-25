@@ -1,0 +1,1 @@
+This wiki is a collection of tutorials and tips on codes, technologies and cool things. Feel free to make suggestions and collaborate ;)
